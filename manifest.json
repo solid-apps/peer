@@ -1,0 +1,11 @@
+{
+  "name": "peer — your Solid pod",
+  "short_name": "peer",
+  "description": "Peer-to-peer video calls through your own pod. Jitsi-style rooms over WebRTC; your pod is just the introducer — audio & video flow directly between peers, no server in the middle.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0fdfa",
+  "theme_color": "#0d9488",
+  "icons": [ { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" } ]
+}
